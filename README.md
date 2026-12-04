@@ -50,6 +50,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0424-longest-repeating-character-replacement) |
 | [0541-reverse-string-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0647-palindromic-substrings) |
@@ -256,6 +257,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0735-asteroid-collision) |
 | [1518-water-bottles](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1518-water-bottles) |
 | [1920-build-array-from-permutation](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1920-build-array-from-permutation) |
@@ -362,6 +364,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0268-missing-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
