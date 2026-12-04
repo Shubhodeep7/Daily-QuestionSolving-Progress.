@@ -76,6 +76,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [3498-reverse-degree-of-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3884-first-matching-character-from-both-ends) |
 | [4030-check-ascii-palindromic](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/4030-check-ascii-palindromic) |
 ## Stack
 |  |
@@ -240,6 +241,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [2540-minimum-common-value](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/2540-minimum-common-value) |
 | [3794-reverse-string-prefix](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/3884-first-matching-character-from-both-ends) |
 | [4030-check-ascii-palindromic](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/4030-check-ascii-palindromic) |
 ## Dynamic Programming
 |  |
