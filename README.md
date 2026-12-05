@@ -367,6 +367,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0412-fizz-buzz](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0628-maximum-product-of-three-numbers) |
+| [0728-self-dividing-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0728-self-dividing-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
 | [1518-water-bottles](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1518-water-bottles) |
