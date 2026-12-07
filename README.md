@@ -143,6 +143,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [1004-max-consecutive-ones-iii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1004-max-consecutive-ones-iii) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1018-binary-prefix-divisible-by-5) |
 | [1051-height-checker](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1051-height-checker) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -274,6 +275,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0605-can-place-flowers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2029-stone-game-ix](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/2029-stone-game-ix) |
@@ -368,6 +370,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0728-self-dividing-numbers) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
 | [1518-water-bottles](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1518-water-bottles) |
