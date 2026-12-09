@@ -44,6 +44,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0020-valid-parentheses](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0032-longest-valid-parentheses) |
+| [0171-excel-sheet-column-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0383-ransom-note) |
@@ -363,6 +364,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0048-rotate-image](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0342-power-of-four) |
