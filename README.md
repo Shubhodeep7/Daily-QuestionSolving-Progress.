@@ -354,6 +354,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0021-merge-two-sorted-lists) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
@@ -381,6 +382,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 | [0908-smallest-range-i](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0908-smallest-range-i) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
 | [1518-water-bottles](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1518-water-bottles) |
