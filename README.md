@@ -133,6 +133,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0628-maximum-product-of-three-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0628-maximum-product-of-three-numbers) |
 | [0735-asteroid-collision](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0875-koko-eating-bananas) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
@@ -373,6 +374,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0728-self-dividing-numbers) |
+| [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -557,5 +559,10 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 ## Geometry
 |  |
 | ------- |
+| [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
