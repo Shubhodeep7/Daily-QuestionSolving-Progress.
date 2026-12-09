@@ -140,6 +140,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 | [0904-fruit-into-baskets](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0905-sort-array-by-parity) |
+| [0908-smallest-range-i](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0977-squares-of-a-sorted-array) |
@@ -378,6 +379,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
+| [0908-smallest-range-i](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0908-smallest-range-i) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
