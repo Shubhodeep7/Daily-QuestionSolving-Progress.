@@ -137,6 +137,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0875-koko-eating-bananas) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
+| [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 | [0904-fruit-into-baskets](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0922-sort-array-by-parity-ii) |
@@ -376,6 +377,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | [0728-self-dividing-numbers](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
+| [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1323-maximum-69-number) |
@@ -491,6 +493,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | ------- |
 | [0048-rotate-image](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0048-rotate-image) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
+| [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/1672-richest-customer-wealth) |
 ## Divide and Conquer
@@ -561,6 +564,7 @@ Feel free to explore, fork, or suggest improvements. Let’s grow together! 🚀
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0883-projection-area-of-3d-shapes) |
+| [0892-surface-area-of-3d-shapes](https://github.com/Shubhodeep7/Daily-QuestionSolving-Progress./tree/master/0892-surface-area-of-3d-shapes) |
 ## Polygons
 |  |
 | ------- |
